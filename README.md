@@ -10,7 +10,7 @@ UPDATE business SET ai = 'working' WHERE it_belongs;
 **On the bench**
 
 - **scottwormington.com** — The builds, findings, and tinkering of Scott. · Live
-- **Data Insights System** — One AI gathers the numbers. A second reads them like an analyst would. Built for a long-term client. · Live
+- **AI Insight System** — One AI gathers the numbers. A second reads them like an analyst would. Built for a long-term client. · Live
 - **Lookout: The Debasement Watchtower** — Watches what money-printing can't make more of. A human presses buy. · Live
 - **Big Shot Golf** — An AI caddie. The foursome, roasted, scored and prophesied. · Building
 - **Next**: Spyglass · Agent Commons
